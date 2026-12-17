@@ -18,8 +18,8 @@ Original file → port: `sac/algos/sac.py` → `sac_torch/algos/sac.py`, `sac/al
 ## Setup
 
 ```powershell
-git clone --recurse-submodules <repo-url>
-cd reinforcement_learning_project
+git clone --recurse-submodules git@github.com:guigsrzde/soft_actor_critic_xrl.git
+cd soft_actor_critic_xrl
 uv sync
 uv run pytest
 ```
